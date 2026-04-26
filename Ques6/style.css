@@ -1,0 +1,127 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #1f2937;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    header {
+      background: #0f172a;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    .about {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about img {
+      width: 250px;
+      border-radius: 10px;
+    }
+
+    .projects-container {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+      gap: 15px;
+      max-height: 400px;
+    }
+
+    .project-box {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: black;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .project-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .skills-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .skill {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      width: 100px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .skill img {
+      width: 40px;
+      margin-bottom: 5px;
+    }
+
+    .contact a {
+      display: block;
+      margin: 5px 0;
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #0f172a;
+      color: white;
+    }
+
+    @media(max-width: 768px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .projects-container {
+        max-height: none;
+      }
+    }
